@@ -6,7 +6,7 @@ package se.icus.mag.elytraindicators.render;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.resources.Identifier;
 import net.minecraft.util.ARGB;
 import net.minecraft.util.CommonColors;
@@ -39,7 +39,7 @@ public class ElytraIndicatorsRenderer {
         int width = getIndicatorSize().getWidth();
         int height = IndicatorSize.TEXTURE_HEIGHT;
 
-        graphics.blit(RenderPipelines.GUI_TEXTURED, texture, x, y, 0, 0, width, height, width, height);
+        graphics.blit(GuiPipeline.TEXTURED, texture, x, y, 0, 0, width, height, width, height);
     }
 
     private void renderGauges(GuiGraphicsExtractor graphics, Minecraft mc, int x, int y) {

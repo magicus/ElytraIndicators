@@ -30,7 +30,7 @@ public class ElytraIndicatorsMod implements ClientModInitializer {
         HudElementRegistry.attachElementAfter(
                 VanillaHudElements.HOTBAR,
                 Identifier.fromNamespaceAndPath(MOD_ID, "elytra_hud"),
-                (graphics, tickDelta) -> renderer.render(graphics, Minecraft.getInstance()));
+                graphics -> renderer.render(graphics, Minecraft.getInstance()));
     }
 
     public static ElytraIndicatorsConfig getConfig() {
